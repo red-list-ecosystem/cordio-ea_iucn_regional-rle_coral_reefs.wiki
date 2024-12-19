@@ -9,7 +9,7 @@ This criterion aims to link the change in geographic distribution to the risk of
 
 **Approach**
 
-As **Coral reef** ecosystems are typically characterised by discrete patches that are distributed across a region, the evaluation of this criterion uses the percent cover of **Hard Coral** to characterise sites and evaluates the proportion of sites that are within a given threshold of coral loss over a standardised time period.
+As **coral reef** ecosystems are typically characterised by discrete patches that are distributed across a region, the evaluation of this criterion uses the percent cover of **Hard Coral** to characterise sites and evaluates the proportion of sites that are within a given threshold of coral loss over a standardised time period.
 
 The script for creating the data object for this criterion can be found here:
 

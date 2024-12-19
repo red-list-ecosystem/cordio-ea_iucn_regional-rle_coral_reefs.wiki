@@ -11,11 +11,16 @@ This wiki page provides an overview of the repository structure and `integrate.R
 
 Upon cloning the data repository, you will notice that there is a high-level folder structure, with folders for data, code, and outputs, and a single `*.R` file (i.e. `integrate.R`).  The individual folders have a nested structure to separate different coding, analysis, and visualisation routines:
 
-![](media/workflow/workflow.jpg)
+<!--![](media/workflow/workflow.jpg)-->
+
+<p align = "center">
+  <img src="media/workflow/workflow.jpg" width = "600">
+</p>
+
 
 This folder structure not only helps keep our data and code organised, it also reflects the **workflow** for the different steps in the project.  For example, data importation and cleaning process (i.e. `creation_code`) creates `*.rda` objects that are saved to the `data_intermediate` folder.  These data objects are then loaded into individual scripts in `analysis_code` to produce outputs (e.g. *.png) and saved to the `figures` folder.  Finally, a script in `reporting` will import `*.png` figures and other binary outputs for creating a report of results in a `*.pdf` format (for example).
 
-While there are alternatives for setting up projects in `R`.  The philosophy of this approach is that individual, modular scripts of < 80-100 lines long are easier to proof read, troubleshoot (if there is a problem), and separate different tasks of data cleaning, analysis, visualisation and reporting.
+While there are alternatives for setting up projects in `R`.  The philosophy of this approach is that individual, modular scripts of < 80-100 lines long are easier to proofread, troubleshoot (if there is a problem), and separate different tasks of data cleaning, analysis, visualisation and reporting.
 
 The advantages of this particular approach will become more apparent as we progress in describing the workflow.
 
@@ -131,5 +136,5 @@ After the **Set up**, the remainder of `integrate.R` goes through the individual
 
 **Next steps**
 
-Now that we have covered how the project repository is set up & aspects of the workflow, we can explore the monitoring and [data standards](https://github.com/franzinho/cordio-ea_iucn_red-list-ecosystems_public/wiki/GCRMN-tier-data-model-and-standards) used in this project.
+Now that we have covered how the project repository is set up & aspects of the workflow, we can explore the monitoring and [data standards](https://github.com/red-list-ecosystem/cordio-ea_iucn_regional-rle_coral_reefs/wiki/GCRMN-tier-data-model-and-standards) used in this project.
 

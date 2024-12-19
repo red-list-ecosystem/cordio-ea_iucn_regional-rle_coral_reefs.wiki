@@ -17,11 +17,12 @@ The RLE analysis workflow is organised into a number of *pre-processing* steps f
 
 As some data sources are used to inform the evaluation of a single criterion, this diagram illustrates the main relationships between `Biological`,  `Spatial` and `Physical` data for individual criteria:
 
- ![](media/workflow/rle_workflow.png)
+<!--![](media/workflow/rle_workflow.png)-->
 
-<!--<p align = "center">
-  <img src="media/workflow/rle_workflow.png” width = "600">
-</p>-->
+<p align = "center">
+  <img src="media/workflow/rle_workflow.png” 
+       alt="Schematic of the general workflow for the RLE evaluation for coral reefs showing links between biological, spatial and physical (e.g. Degree Heating Weeks (DHW), Representative Concentration Pathways (RCP)) data and analytical steps." width = "600">
+</p>
 
 For several criteria, there is a calculation of *weighted* and *unweighted* criteria based on the amount of coral reef habitat in each area of analysis (i.e. in this case, the **Ecoregion** based on the Marine Ecosystems of the World (MEOW).
 
@@ -30,5 +31,5 @@ Once individual criteria are evaluated, there are a number of scripts for output
 
 **Next steps**
 
-Now that we have a better idea of the analysis workflow, we can dive into the [details](https://github.com/franzinho/cordio-ea_iucn_red-list-ecosystems_public/wiki/Using-integrate.R) for using `integrate.R` to guide you through the analysis sequence.
+Now that we have a better idea of the analysis workflow, we can dive into the [details](https://github.com/red-list-ecosystem/cordio-ea_iucn_regional-rle_coral_reefs/wiki/Using-integrate.R) for using `integrate.R` to guide you through the analysis sequence.
 

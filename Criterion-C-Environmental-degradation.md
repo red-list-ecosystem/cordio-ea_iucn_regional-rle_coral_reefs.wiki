@@ -1,6 +1,6 @@
 **Context**
 
-Criterion C **Environmental degradation** provides a means for assessing declines in ecosystem function based on symptoms of abiotic (environmental) degradation.  For *coral reef* ecosystems, there can be a number of abiotic variables that influence coral growth and survival, including Sea Surface Temperature (SST), Degree Heating Weeks (DHW), sedimentation and the influence of severe storms.
+Criterion C **Environmental degradation** provides a means for assessing declines in ecosystem function based on symptoms of abiotic (environmental) degradation.  For *coral reef* ecosystems, there can be numerous abiotic variables that influence coral growth and survival, including Sea Surface Temperature (SST), Degree Heating Weeks (DHW), sedimentation and the influence of severe storms.
 
 This project follows the regional analysis of the Western Indian Ocean (WIO) by [Obura, et al. 2022](https://www.nature.com/articles/s41893-021-00817-0).  This analysis used **Criterion C2a** referring to future declines over a 50 year time period, measured by the exceeding Degree Heating Weeks (DHW) of 12 more than 2 years per decade based on future projections from climate change forecasts (i.e. RCP 6.0).
 

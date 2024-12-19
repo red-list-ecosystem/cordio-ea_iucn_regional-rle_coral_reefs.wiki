@@ -1,6 +1,6 @@
 **Context**
 
-The evaluation of status for each RLE criterion are based on the IUCN guidelines [2024](https://portals.iucn.org/library/node/51533).  This project implements the threat categories according to these standardised measures.
+The evaluation of status for each RLE criterion are based on the IUCN [guidelines 2024](https://portals.iucn.org/library/node/51533).  This project implements the threat categories according to these standardised measures.
 
 This wiki page provides an overview of the status evaluation for the individual criteria for evaluating regional *coral reef* ecosystems.
 

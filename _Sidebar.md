@@ -8,7 +8,7 @@
 * [[Evaluation of subcriteria]]
 * [[General assessment workflow]]
 
-**Introduction to RLE analysis for Coral Reefs**
+**Introduction to RLE analysis for coral reefs**
 
 * [[Overview of workflow for RLE analysis]]
 * [[Using integrate.R]]

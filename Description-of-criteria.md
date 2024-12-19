@@ -4,9 +4,9 @@ Having a better understanding of the *ecosystem typology* to define the ecosyste
 
 The RLE risk assessment framework includes five criteria, including:
 
-* Two criteria associated with spatial symptoms of ecosystem collapse: declining distribution (Criterion A) and restricted distribution (Criterion B);
-* Two criteria used to assess functional symptoms of ecosystem collapse: environmental degradation (Criterion C) and disruption of biotic processes and interactions (Criterion D);
-* Multiple threats and symptoms are assessed using an integrated model of ecosystem dynamics to produce quantitative estimates of the risk of collapse (Criterion E);
+* Two criteria associated with spatial symptoms of ecosystem collapse: declining distribution (**Criterion A**) and restricted distribution (**Criterion B**);
+* Two criteria used to assess functional symptoms of ecosystem collapse: environmental degradation (**Criterion C**) and disruption of biotic processes and interactions (**Criterion D**);
+* Multiple threats and symptoms are assessed using an integrated model of ecosystem dynamics to produce quantitative estimates of the risk of collapse (**Criterion E**);
 
 and are formally defined as follows:
 

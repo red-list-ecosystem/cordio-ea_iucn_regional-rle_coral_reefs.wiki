@@ -23,5 +23,5 @@ Some regions may also include multiple monitoring periods within a year.  Users 
 
 **Next steps**
 
-After having a better understanding of the general **Context and Approach** and introduction to the **Workflow** and **Data**, we can move onto the [Evaluation of criteria](https://github.com/franzinho/cordio-ea_iucn_red-list-ecosystems_public/wiki/Data-pre-processing).
+After having a better understanding of the general **Context and Approach** and introduction to the **Workflow** and **Data**, we can move onto the [Evaluation of criteria](https://github.com/red-list-ecosystem/cordio-ea_iucn_regional-rle_coral_reefs/wiki/Data-pre-processing).
 

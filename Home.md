@@ -9,13 +9,9 @@ The [Red List of Ecosystems](https://iucnrle.org/) (RLE) provides a global frame
 
 Risk categories are assigned according to five criteria, including:
 
-* Two criteria associated with spatial symptoms of ecosystem collapse: declining distribution (Criterion A) and restricted distribution (Criterion B);
-* Two criteria used to assess functional symptoms of ecosystem collapse: environmental degradation (Criterion C) and disruption of biotic processes and interactions (Criterion D);
-* Multiple threats and symptoms are assessed using an integrated model of ecosystem dynamics to produce quantitative estimates of the risk of collapse (Criterion E).
-
-This framework has been used to estimate the vulnerability of coral reef ecosystem collapse in the Western Indian Ocean (WIO) by 
-
-CORDIO East Africa has received funding from the MSC Foundation to undertake an extension of the RLE framework to apply to coral reef regions globally.  The initiative includes setting up data sharing standards for an online data repository and an accessible online code repository to support GCRMN nodes in implementing regional RLE analysis.  This analysis framework is based on the Western Indian Ocean (WIO) RLE regional assessment.
+* Two criteria associated with spatial symptoms of ecosystem collapse: declining distribution (**Criterion A**) and restricted distribution (**Criterion B**);
+* Two criteria used to assess functional symptoms of ecosystem collapse: environmental degradation (**Criterion C**) and disruption of biotic processes and interactions (**Criterion D**);
+* Multiple threats and symptoms are assessed using an integrated model of ecosystem dynamics to produce quantitative estimates of the risk of collapse (**Criterion E**).
 
 This initiative includes setting up data sharing standards for an online data repository and creating an accessible online code repository to support GCRMN nodes in implementing regional RLE analysis. This analysis framework is based on the Western Indian Ocean (WIO) RLE regional assessment by [Obura, et al. 2022](https://www.nature.com/articles/s41893-021-00817-0).
 
