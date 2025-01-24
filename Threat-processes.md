@@ -1,6 +1,6 @@
 **Context**
 
-It is useful to consider the RLE criteria used to evaluate the risk of ecosystem collapse in the context of **threatening processes** that represent the *Risk of loss of characteristic native biota*.
+It is useful to consider the RLE criteria used to evaluate the risk of ecosystem collapse in the context of **threatening processes** that represent the *Risk of loss of characteristic native biota*.  Details of threat categories can be found [here](https://portals.iucn.org/library/node/51533).
 
 
 **Threatening processes** are generally aligned to processes that affect ecosystem *distribution* and ecosystem *process*.  In turn, threatening processes relate to individual evaluation criteria through various *mechanisms* and *symptoms* of ecosystem collapse:

@@ -2,6 +2,8 @@
 
 The RLE risk assessment framework includes a number of *subcriteria* that can be used to reflect different temporal (e.g. past (over the past 50 years), future (over the next 50 years), _et cetera_) or spatial scales.  These *subcriteria* provide a means to standardise the RLE categorisation depending on the data that are available.
 
+Comprehensive guidelines on the *subcriteria* can be found [here](https://portals.iucn.org/library/node/51533).
+
 The general methodology for defining *criteria* and *subcriteria* follow a rule-based framework that can be visualised in this hierarchy:
 
 <p align = "center">
