@@ -1,4 +1,4 @@
-Welcome to the **CORDIO-EA IUCN Red List for Ecosystems for Coral Reefs**  wiki!
+Welcome to the **CORDIO-EA IUCN Red List of Ecosystems for Coral Reefs**  wiki!
 
 The IUCN [Red List of Ecosystems](https://iucnrle.org/) (RLE) provides a global framework for assessing the risk of collapse for ecosystems and serves as an additional tool to support resource use and conservation planning. This methodology, based on a similar framework to the [Red List of Threatened Species](https://www.iucnredlist.org/),  provides a consistent and standardised approach for evaluating ecosystems risk of collapse. The RLE is also a Headline indicator for the Kunming-Montreal Global Biodiversity Framework.
 
