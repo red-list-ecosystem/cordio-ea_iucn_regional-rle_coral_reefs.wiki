@@ -15,7 +15,7 @@ Risk categories are assigned according to five criteria, including:
 
 This initiative includes setting up data sharing standards for an online data repository and creating an accessible online code repository to support GCRMN nodes in implementing regional RLE analysis. This analysis framework is based on the Western Indian Ocean (WIO) RLE regional assessment by [Obura, et al. 2022](https://www.nature.com/articles/s41893-021-00817-0).
 
-The individual pages of this wiki provide background to the IUCN RLE standard, including its concepts and methodology, and the  the approach for evaluating the risk of coral reef ecosystems collapse using the RLE. There are instruction pages for evaluating key criteria, collating results, and visualisation for standardised reporting. As this project is in early development and evolving rapidly, any contributions that can enhance its development & sharpen its focus are greatly appreciated!
+The individual pages of this wiki provide background to the IUCN RLE standard, including concepts and methodology and the approach for evaluating the risk of coral reef ecosystems collapse. There are instruction pages for evaluating key criteria, collating results and visualisation for standardised reporting. As this project is in early development and evolving rapidly, any contributions that can enhance its development & sharpen its focus are greatly appreciated!
 
-_This project is a collaboration between CORDIO East Africa, IUCN, and regional members of the Global Coral Reef Monitoring Network (GCRMN) of ICRI,  with the support of MSC Foundation.._
+_This project is a collaboration between CORDIO East Africa, IUCN, and regional members of the Global Coral Reef Monitoring Network (GCRMN) of ICRI with the support of MSC Foundation._
 
