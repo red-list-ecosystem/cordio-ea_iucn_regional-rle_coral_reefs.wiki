@@ -1,6 +1,6 @@
 **Context**
 
-The IUCN Red List of Ecosystems is a global standard for assessing the risk to ecosystems. based on a standardised [typology of ecosystems](https://global-ecosystems.org/).  This project focuses on the application of the RLE evaluation methodology to **coral reefs**.
+The IUCN Red List of Ecosystems is a global standard for assessing the risk to ecosystems. based on a standardised [typology of ecosystems](https://global-ecosystems.org/).  This project focuses on the application of the RLE evaluation methodology to **coral reef** ecosystems.
 
 
 <p align = "center">

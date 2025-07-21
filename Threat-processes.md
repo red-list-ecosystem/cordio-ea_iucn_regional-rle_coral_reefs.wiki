@@ -11,7 +11,7 @@ Details of threat categories can be found [here](https://portals.iucn.org/librar
 </p>
 
 For example:
-* **Criterion A** reflects the causal mechanisms of Declining distribution, such as the habitat loss, *reduced carrying capacity (habitat quantity) and reduced niche diversity*. .
+* **Criterion A** reflects the causal mechanisms of Declining distribution, such as the habitat loss, *reduced carrying capacity (habitat quantity) and reduced niche diversity*
 * **Criterion B** assesses the *susceptibility of ecosystems with restricted geographic distributions to spatially explicit threats and catastrophes* that could impact the entire ecosystem
 * **Criterion C** evaluates environmental degradation, focusing on the degradation of the  *abiotic environment*
 * **Criterion D** examines the disruption of key biotic processes and interactions, such as changes in species composition, loss of keystone species, altered trophic structures, and interference with mutualistic relationships can reflect.  *Reduced vital rates and species associations, such as mutualisms, and increased interference*
